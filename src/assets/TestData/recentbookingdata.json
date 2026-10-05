@@ -1,0 +1,18 @@
+[
+  {
+    "id":1,
+    "name":"Temple",
+    "type":true,
+    "description":"Temple lorem Temple loremTemple loremTemple loremTemple loremTemple loremTemple lorem",
+    "user":{
+      "id":"templeUser01"
+    },
+    "price":1200,
+    "status":1,
+    "package_files": [
+      {
+        "file_url": "../../../assets/img/tour-details/image-1.png"
+      }
+    ]
+  }
+]
